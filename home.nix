@@ -249,6 +249,8 @@ in {
         set-option -ga terminal-overrides ",xterm-256color:Tc"
         # bg color of active pane, https://www.color-hex.com/color-palette/1029048, darkest
         setw -g window-active-style 'bg=#292e39'
+
+        bind-key j command-prompt -p "send pane to:"  "join-pane -t '%%'"
       '';
     };
   };
