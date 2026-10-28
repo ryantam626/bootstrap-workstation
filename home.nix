@@ -137,6 +137,12 @@ in {
 
         # Show SLOP indicator in prompt if we're in a SLOP workspace (requires the slop-workspace-utils.sh script above)
         PROMPT='$(slop_prompt_indicator)%(?:%{$fg_bold[green]%}➜ :%{$fg_bold[red]%}➜ ) %{$fg[cyan]%}%c%{$reset_color%} $(git_prompt_info)'
+
+        # The next line updates PATH for the Google Cloud SDK.
+        if [ -f '/home/rtam/workspace/jv/sabacc-next/local/google-cloud-sdk/path.zsh.inc' ]; then . '/home/rtam/workspace/jv/sabacc-next/local/google-cloud-sdk/path.zsh.inc'; fi
+
+        # The next line enables shell command completion for gcloud.
+        if [ -f '/home/rtam/workspace/jv/sabacc-next/local/google-cloud-sdk/completion.zsh.inc' ]; then . '/home/rtam/workspace/jv/sabacc-next/local/google-cloud-sdk/completion.zsh.inc'; fi
       ''; in lib.mkMerge [ initExtraFirst initExtra ];
       shellAliases = {
         copy = "xclip -selection clipboard";
