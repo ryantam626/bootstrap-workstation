@@ -424,8 +424,8 @@ in {
     };
 
     "org/gnome/desktop/background" = {
-      picture-uri = "file:///home/${username}/.local/share/wallpapers/dunkirk.png";
-      picture-uri-dark = "file:///home/${username}/.local/share/wallpapers/dunkirk.png";
+      picture-uri = "file:///home/${username}/.local/share/wallpapers/fuji.jpeg";
+      picture-uri-dark = "file:///home/${username}/.local/share/wallpapers/fuji.jpeg";
       picture-options = "zoom";
     };
 
