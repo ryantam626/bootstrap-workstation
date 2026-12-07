@@ -1,4 +1,4 @@
-{ lib, config, pkgs, ... }:
+{ lib, config, pkgs, zig-overlay, ... }:
 
 let
   username = "rtam";
@@ -21,8 +21,10 @@ in {
   # The home.packages option allows you to install Nix packages into your
   # environment.
   home.packages = [
+   zig-overlay.packages.${pkgs.stdenv.hostPlatform.system}."0.17.1"
    pkgs.emacs
    pkgs.jq
+   pkgs.go_1_24
    pkgs.curl
    pkgs.cascadia-code
    pkgs.gh
